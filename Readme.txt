@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/trinhcongthanh88/vanbanchuan-update/main/latest.txt

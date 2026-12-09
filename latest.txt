@@ -1,3 +1,3 @@
 version=1.7.1
-installer=https://github.com/trinhcongthanh88/vanbanchuan-update/blob/6549cd2474615d3a7c5992dd2f01f559bbeb361a/VanBanChuan-Setup-1.7.1.exe
+installer=https://raw.githubusercontent.com/trinhcongthanh88/vanbanchuan-update/main/VanBanChuan-Setup-1.7.1.exe
 notes=Them Cau hinh don vi, sua loi Van ban mau
